@@ -1,0 +1,6 @@
+{
+  "name": "QuickCal",
+  "description": "A lightweight, no-AI, keyboard-first utility for adding events to Google Calendar without opening Google Calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
